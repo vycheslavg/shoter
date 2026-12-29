@@ -1,0 +1,22 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"E:/stblocade/shoter/shoter/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"E:/stblocade/shoter/shoter/Content/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.uasset",
+				"E:/stblocade/shoter/shoter/Content/ThirdPerson/Blueprints/WB_crosheir.uasset",
+				"E:/stblocade/shoter/shoter/Content/AnimStarterPack/UE5/UE5_Reload_Shotgun_Hip_Montage.uasset",
+				"E:/stblocade/shoter/shoter/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"E:/stblocade/shoter/shoter/Content/ThirdPerson/Blueprints/BP_fire.uasset",
+				"E:/stblocade/shoter/shoter/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/VS/XX060WNO6GEZU5BZQCLZPP.uasset",
+				"E:/stblocade/shoter/shoter/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/UE/6GZUF30GXV7ZS31CCLOD3K.uasset",
+				"E:/stblocade/shoter/shoter/Content/AnimStarterPack/UE5/UE5_Death_Ironsights_2_Montage.uasset",
+				"E:/stblocade/shoter/shoter/Content/ThirdPerson/Blueprints/WB_crosheir1.uasset",
+				"E:/stblocade/shoter/shoter/Content/ThirdPerson/Blueprints/WB_did.uasset"
+			]
+		}
+	]
+}
