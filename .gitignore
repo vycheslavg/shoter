@@ -1,0 +1,7 @@
+.vs/
+Intermediate/
+Binaries/
+DerivedDataCache/
+Saved/
+*.VC.db
+*.pch
